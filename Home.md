@@ -15,4 +15,5 @@ We have two sections for each End-User and Developer here. Please check what you
   * From BetterHI3Launcher
 
 ## Developer Guide
-* Requirements for Building the App.
+* Requirements for Building the App
+* Localization Contribution
