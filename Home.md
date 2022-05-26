@@ -4,7 +4,7 @@ This wiki will help you how to use this launcher properly.
 We have two sections for each End-User and Developer here. Please check what you want to do with it :D
 
 ## End-User Guide
-* Installation Guide
+* [**Installation Guide**](https://github.com/neon-nyan/CollapseLauncher/wiki/Installation-Guide)
 * Getting Started
 * Game Installation
   * Honkai Impact 3rd
