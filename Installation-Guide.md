@@ -46,7 +46,7 @@ Go to the Release Page [**here**](https://github.com/neon-nyan/CollapseLauncher/
 
 Extract both files with some tool like [**7-Zip**](https://www.7-zip.org/download.html) or other LZMA2 compatible archiver like WinRAR.
 
-After that, right click on ``Install.bat`` file to install the prequesties or skip it if you already did.
+After that, right click on ``Install.bat`` file and click ``Run as Administrator`` to install the prequesties or skip it if you already did.
 
 <img src="https://user-images.githubusercontent.com/30566970/170470094-e174b0fa-f7f6-46c0-80da-4e1e3e758926.png" width="512"/>
 
