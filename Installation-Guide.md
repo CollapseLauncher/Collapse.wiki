@@ -11,7 +11,7 @@ After it opens, You will able to see the Version and Build Number of your OS.
 ## How to indicate the support based on Version Number?
 If the Version Number says one of these numbers:
 
-``1809`` ``1903`` ``1909`` ``2004`` ``20H2`` ``21H1`` ``21H2``
+``1809`` ``1903`` ``1909`` ``2004`` ``20H2`` ``21H1`` ``21H2`` ``22H1`` ``or higher``
 
 That means, your OS are supported by this launcher.
 
