@@ -5,15 +5,15 @@ We have two sections for each End-User and Developer here. Please check what you
 
 ## End-User Guide
 * [**Installation Guide**](https://github.com/neon-nyan/CollapseLauncher/wiki/Installation-Guide)
-* Getting Started
-* Game Installation
-  * Honkai Impact 3rd
-  * Genshin Impact
-* How to Update My Game with Delta Patch
-* Migrating Existing Game
-  * From Official Launcher
-  * From BetterHI3Launcher
+* ~~Getting Started~~ Coming Soon
+* ~~Game Installation~~ Coming Soon
+  * ~~Honkai Impact 3rd~~ Coming Soon
+  * ~~Genshin Impact~~ Coming Soon
+* ~~How to Update My Game with Delta Patch~~ Coming Soon
+* ~~Migrating Existing Game~~ Coming Soon
+  * ~~From Official Launcher~~ Coming Soon
+  * ~~From BetterHI3Launcher~~ Coming Soon
 
 ## Developer Guide
-* Requirements for Building the App
-* Localization Contribution
+* ~~Requirements for Building the App~~ Coming Soon
+* ~~Localization Contribution~~ Coming Soon
