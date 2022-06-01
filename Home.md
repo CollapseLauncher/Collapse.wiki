@@ -6,9 +6,7 @@ We have two sections for each End-User and Developer here. Please check what you
 ## End-User Guide
 * [**Installation Guide**](https://github.com/neon-nyan/CollapseLauncher/wiki/1.-Installation-Guide)
 * [**Getting Started**](https://github.com/neon-nyan/CollapseLauncher/wiki/2.-Getting-Started)
-* ~~Game Installation~~ Coming Soon
-  * ~~Honkai Impact 3rd~~ Coming Soon
-  * ~~Genshin Impact~~ Coming Soon
+* [**Game Installation**](https://github.com/neon-nyan/CollapseLauncher/wiki/3.-Game-Installation)
 * ~~How to Update My Game with Delta Patch~~ Coming Soon
 * ~~Migrating Existing Game~~ Coming Soon
   * ~~From Official Launcher~~ Coming Soon
