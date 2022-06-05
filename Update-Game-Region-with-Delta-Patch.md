@@ -2,6 +2,11 @@
 Delta Patch Update feature is an update mechanism which doesn't require you to re-download the entire game and much smaller size. This feature will only update the differences between files from previous and next version and produces the new patched files which will be used for the next version.
 This feature was first introduced to Collapse Launcher in [**1.0.22.3-RC1-Preview**](https://github.com/neon-nyan/CollapseLauncher/releases/tag/CL-v1.0.22.3-rc1-pre) build and this feature doesn't exist on the default launcher.
 
+This feature is only available for Honkai Impact 3rd, including these regions:
+- Southeast Asia (Region Code: ``Hi3SEA``)
+- Global (Region Code: ``Hi3Global``)
+- Mainland China (Region Code: ``Hi3CN``)
+
 # How-To
 ### 1. Download the ``.patch`` (Recipe) file
 Firstly, you have to download the "**Recipe**" file to be used for the update. You can find it in this [**MediaFire link here**](https://app.mediafire.com/9oulpz44spwxd).
