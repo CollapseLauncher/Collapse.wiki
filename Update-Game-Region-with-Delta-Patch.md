@@ -9,7 +9,7 @@ This feature is only available for Honkai Impact 3rd, including these regions:
 
 # How-To
 ### 1. Download the ``.patch`` (Recipe) file
-Firstly, you have to download the "**Recipe**" file to be used for the update. You can find it in this [**MediaFire link here**](https://app.mediafire.com/9oulpz44spwxd).
+Firstly, you have to download the "**Recipe**" file to be used for the update. You can find it in this [**MediaFire link here**](https://www.mediafire.com/folder/9oulpz44spwxd/Hi3DeltaPatch).
 After the link opened, choose the folder of version number you want to update.
 
 For Example: If you have 5.6 version number and you need to update it to 5.7, then go to ``5.6.0-5.7.0`` folder.
