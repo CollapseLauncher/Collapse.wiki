@@ -1,4 +1,4 @@
-# Welcome to the Collapse Launcher wiki!
+# Welcome to the Collapse wiki!
 
 ## End-User Guide
 * [**Installation Guide**](https://github.com/neon-nyan/CollapseLauncher/wiki/1.-Installation-Guide)
