@@ -6,12 +6,20 @@ This feature was first introduced to Collapse Launcher in [**1.0.22.3-RC1-Previe
 This feature is only available for Honkai Impact 3rd, for the following regions:
 - Southeast Asia
 - Global
-- Mainland China
+- ~Mainland China~ Currently unavailable
 
 # How-To
 ### 1. Download the ``.patch`` (Recipe) file
-Collapse no longer downloads the *Recipe* file automatically due to their size. You have to download the "**Recipe**" file to be used for the update. You can [**find them here**](https://www.mediafire.com/folder/9oulpz44spwxd/Hi3DeltaPatch).
-After the link opened, choose the folder of version number you want to update.
+Collapse no longer downloads the *Recipe* file automatically due to their size. You have to download the "**Recipe**" file to be used for the update. ~You can [**find them here**](https://www.mediafire.com/folder/9oulpz44spwxd/Hi3DeltaPatch).
+After the link opened, choose the folder of version number you want to update.~
+#### New Delta links for 6.0 -> 7.0
+> Global
+- [Compressed 1.52GB](https://r2.bagelnl.my.id/hi3-deltas/HI3_Global/Hi3Global_6.9.0_7.0.0_zstd_3141910106ac_25B26031E7331426CCF869FF59DDA1E7.patch)
+- [Uncompressed 1.95GB](https://r2.bagelnl.my.id/hi3-deltas/HI3_Global/Hi3Global_6.9.0_7.0.0_nocomp_3141910106ac_A31DDCA9F0A477CDFAEE38175BAD2414.patch)
+
+> SEA
+- [Compressed 1.57GB](https://r2.bagelnl.my.id/hi3-deltas/HI3_SouthEastAsia/Hi3SEA_6.9.0_7.0.0_zstd_8490f6dfa13b_5F2FB3D0BD69843B371548C54EBAE83F.patch)
+- [Uncompressed 1.96GB](https://r2.bagelnl.my.id/hi3-deltas/HI3_SouthEastAsia/Hi3SEA_6.9.0_7.0.0_nocomp_8490f6dfa13b_B37775CDE87DC05EC54436CFC3262643.patch)
 
 For example, if you want to upgrade to version 5.7, then go to ``5.6.0-5.7.0`` folder, etc.
 
