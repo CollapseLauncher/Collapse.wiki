@@ -12,7 +12,7 @@ This feature is only available for Honkai Impact 3rd, for the following regions:
 ### 1. Download the ``.patch`` (Recipe) file
 Collapse no longer downloads the *Recipe* file automatically due to their size. You have to download the "**Recipe**" file to be used for the update. ~You can [**find them here**](https://www.mediafire.com/folder/9oulpz44spwxd/Hi3DeltaPatch).
 After the link opened, choose the folder of version number you want to update.~
-#### New Delta links for 6.0 -> 7.0
+#### New Delta links for 7.0 -> 7.1
 > SEA
 - [Compressed 2.1GB](https://r2.bagelnl.my.id/hi3-deltas/HI3_SouthEastAsia/Hi3SEA_7.0.0_7.1.0_zstd_d4bd6e31f501_8D6ED4ECB952AAF396300A8DE3D2F08D.patch)
 - [Uncompressed 2.5GB](https://r2.bagelnl.my.id/hi3-deltas/HI3_SouthEastAsia/Hi3SEA_7.0.0_7.1.0_nocomp_d4bd6e31f501_C510E0899157E8E2F0CEBCBC591B6847.patch)
