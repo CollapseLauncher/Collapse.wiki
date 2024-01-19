@@ -13,21 +13,7 @@ This feature is only available for Honkai Impact 3rd, for the following regions:
 Collapse no longer downloads the *Recipe* file automatically due to their size. You have to download the "**Recipe**" file to be used for the update. ~You can [**find them here**](https://www.mediafire.com/folder/9oulpz44spwxd/Hi3DeltaPatch).
 After the link opened, choose the folder of version number you want to update.~
 For more up-to-date links, please [join our Discord server!](https://discord.gg/vJd2exaS7j)
-#### New Delta links for 7.1 -> 7.2
-> Global (435MB)
-https://r2.bagelnl.my.id/hi3-deltas/HI3_Global/Hi3Global_7.1.0_7.2.0_zstd_crc32_081E4BF4591ABE751CC144DA6FD35A16.patch
-
-> SEA (433MB)
-https://r2.bagelnl.my.id/hi3-deltas/HI3_SouthEastAsia/Hi3SEA_7.1.0_7.2.0_zstd_crc32_5D05006F9556423F45DA840236E166AB.patch
-
-> JP (433MB)
-https://r2.bagelnl.my.id/hi3-deltas/HI3_JP/Hi3JP_7.1.0_7.2.0_zstd_crc32_0745F0F58550808F252F371A7A2AFC40.patch
-
-> KR (432MB)
-https://r2.bagelnl.my.id/hi3-deltas/HI3_KR/Hi3KR_7.1.0_7.2.0_zstd_crc32_19A2A459D4C008D02128EC864162C332.patch
-
-> TW (433MB)
-https://r2.bagelnl.my.id/hi3-deltas/HI3_TW/Hi3TW_7.1.0_7.2.0_zstd_crc32_59C5B3DDD681F5FC61A2C8F195E6F059.patch
+Link to our CDN for the deltas update: https://r2-render.bagelnl.my.id/hi3-deltas/
 
 
 For example, if you want to upgrade to version 5.7, then go to ``5.6.0-5.7.0`` folder, etc.
