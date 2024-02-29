@@ -15,7 +15,7 @@ After the link opened, choose the folder of version number you want to update.~
 
 For more up-to-date links, please [join our Discord server!](https://discord.gg/vJd2exaS7j).
 
-Link will not be provided here no more due to changes that might need to be checked before a patch can apply. Please join the server for more up-to-date announcements.
+> Link will not be provided here no more due to changes that might need to be checked before a patch can apply. Please join the server for more up-to-date announcements.
 
 
 For example, if you want to upgrade to version 5.7, then go to ``5.6.0-5.7.0`` folder, etc.
