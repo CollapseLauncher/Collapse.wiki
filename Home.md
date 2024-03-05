@@ -8,6 +8,6 @@
 * [**Update Game with Delta Patch**](https://github.com/neon-nyan/CollapseLauncher/wiki/Update-Game-Region-with-Delta-Patch)
 
 ## Developer Guide
-* [Localization Contribution Guidelines](https://crowdin.com/project/collapse-launcher) 
+* [Localization Contribution Guidelines](https://explore.transifex.com/collapse-launcher/collapse-mainapp/) 
 * [Code Contribution Guidelines & Local Environment Requirements](https://github.com/neon-nyan/Collapse/blob/main/CONTRIBUTING.md)
 * [Disclosing a Security Vulnerability](https://github.com/neon-nyan/Collapse/blob/main/SECURITY.md)
