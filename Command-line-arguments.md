@@ -16,6 +16,9 @@ Starts Collapse hidden in the system tray.
 
 ### Examples
 ```
+CollapseLauncher.exe tray
+```
+```
 collapse://tray
 ```
 
@@ -88,7 +91,7 @@ Loads a specific game/region when launching Collapse.
 ### Examples
 - Load Genshin Impact (last used region)
 ```
-collapse://open -g "Genshin Impact"
+CollapseLauncher.exe open -g "Genshin Impact"
 ```
 - Load Honkai: Star Rail (Bilibili region)
 ```
@@ -96,5 +99,5 @@ collapse://open -g "Honkai: Star Rail" -r Bilibili
 ```
 - Load and start Honkai Impact 3rd (Southeast Asia region)
 ```
-collapse://open -g "Honkai Impact 3rd" -r "Southeast Asia" -p
+CollapseLauncher.exe open -g "Honkai Impact 3rd" -r "Southeast Asia" -p
 ```
