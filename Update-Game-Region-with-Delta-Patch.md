@@ -23,8 +23,8 @@ Therefore, this delta-patch will only be available for certain regions for each 
 > **: The delta-patch for Mainland China can be applied for Bilibili by renaming the "Region Code" from "SRCN" to "HSRCNBilibili" of the .patch file.
 
 # How-To
-### 1. Download the ``.patch`` (Recipe) file
-Collapse no longer downloads the *Recipe* file automatically due to their size. You have to download the "**Recipe**" file to be used for the update.
+### 1. Download the ``.patch`` (Delta-patch) file
+Collapse no longer downloads the *Delta-patch* file automatically due to their size. You have to download the "**Delta-patch**" file to be used for the update.
 For more up-to-date links, please [join our Discord server!](https://discord.gg/vJd2exaS7j). Once you have joined to the Discord Server, make sure to check the specific #delta-patch channel in the "Git Feeds" category. Then find the link to download the delta-patch file.
 
 [<img width="720" src="https://github.com/user-attachments/assets/70baf253-37da-47a8-a627-f8f0da181153"/>](https://github.com/user-attachments/assets/70baf253-37da-47a8-a627-f8f0da181153)
@@ -51,7 +51,7 @@ Once the download has finished, move the ``.patch`` file to the game folder.
 > button to open the game folder.
 
 ### 3. Start the Update
-Once you have successfully moved the file to your game directory, Collapse will automatically detect click on the Delta Patch file. If it does not, please restart the launcher before attempting the update operation.
+Once you have successfully moved the file to your game directory, Collapse will automatically detect click on the Delta-patch file. If it does not, please restart the launcher before attempting the update operation.
 
 Once the file has been detected, click on the ``Update Game`` button and click ``Yes`` at the dialog. While the process is running, please **DO NOT CLOSE** the launcher and **Do not Panic** if the progress bar does not move or the program becomes unresponsive.
 
