@@ -25,14 +25,16 @@ Therefore, this delta-patch will only be available for certain regions for each 
 # How-To
 ### 1. Download the ``.patch`` (Recipe) file
 Collapse no longer downloads the *Recipe* file automatically due to their size. You have to download the "**Recipe**" file to be used for the update.
-For more up-to-date links, please [join our Discord server!](https://discord.gg/vJd2exaS7j).
+For more up-to-date links, please [join our Discord server!](https://discord.gg/vJd2exaS7j). Once you have joined to the Discord Server, make sure to check the specific #delta-patch channel in the "Git Feeds" category. Then find the link to download the delta-patch file.
+
+[<img width="720" src="https://github.com/user-attachments/assets/70baf253-37da-47a8-a627-f8f0da181153"/>](https://github.com/user-attachments/assets/70baf253-37da-47a8-a627-f8f0da181153)
 
 > Link will not be provided here no more due to changes that might need to be checked before a patch can apply. Please join the server for more up-to-date announcements.
 
+Once you opened the link, you will find the folder which contains each of the version to be updated to.
+For example, if you wanted to update your game to version 7.8, then go to ``7.7.0 - 7.8.0`` folder, etc.
 
-For example, if you want to upgrade to version 5.7, then go to ``5.6.0-5.7.0`` folder, etc.
-
-You will find a few recipe files to choose from. Select the region you want to update to, then click on the "``...``" icon at the right side of the file and select ``Download`` to download the file to your machine.
+You will find a few delta-patch files to choose from. Select the region you want to update to, then click on the "``...``" icon at the right side of the file and select ``Download`` to download the file to your machine.
 
 > Note:
 > The following region codes are used to identify regions which are compatible with the Delta Patch update format
@@ -40,7 +42,7 @@ You will find a few recipe files to choose from. Select the region you want to u
 > - ``Hi3Global`` -> Global
 > - ``Hi3CN`` -> Mainland China
 
-[<img width="720" src="https://user-images.githubusercontent.com/30566970/171467972-aced1b0e-6fb9-4437-aeaf-77b2713e6da3.png"/>](https://user-images.githubusercontent.com/30566970/171467972-aced1b0e-6fb9-4437-aeaf-77b2713e6da3.png)
+[<img width="720" src="https://github.com/user-attachments/assets/e4c8f888-22b1-4d0f-a6dd-05e2e7e0d968"/>](https://github.com/user-attachments/assets/e4c8f888-22b1-4d0f-a6dd-05e2e7e0d968)
 
 ### 2. Move the ``.patch`` (Recipe) file to Game Folder
 Once the download has finished, move the ``.patch`` file to the game folder. 
