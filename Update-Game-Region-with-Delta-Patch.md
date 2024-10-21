@@ -3,16 +3,28 @@ The Delta Patch Update feature is an update function that Collapse uses which do
 
 This feature was first introduced to Collapse Launcher in [**1.0.22.3-RC1-Preview**](https://github.com/neon-nyan/CollapseLauncher/releases/tag/CL-v1.0.22.3-rc1-pre) and  ***does not exist*** the default launcher.
 
-This feature is only available for Honkai Impact 3rd, for the following regions:
-- Southeast Asia
-- Global
-- ~Mainland China~ Currently unavailable
+This feature is only available for **Honkai Impact 3rd** and **Honkai: Star Rail** at the moment (other game releases might be considered to be available in the future).
+Therefore, this delta-patch will only be available for certain regions for each games, including:
+## Honkai Impact 3rd
+* Southeast Asia
+* Global
+* Mainland China *
+* TW/HK/MO *
+* Korea *
+* Japan *
+
+> *: The delta-patch feature is tentatively available for this region.
+## Honkai: Star Rail
+* Global
+* Mainland China *
+* Bilibili ** *
+
+> *: The delta-patch feature is tentatively available for this region.<br/>
+> **: The delta-patch for Mainland China can be applied for Bilibili by renaming the "Region Code" from "SRCN" to "HSRCNBilibili" of the .patch file.
 
 # How-To
 ### 1. Download the ``.patch`` (Recipe) file
-Collapse no longer downloads the *Recipe* file automatically due to their size. You have to download the "**Recipe**" file to be used for the update. ~You can [**find them here**](https://www.mediafire.com/folder/9oulpz44spwxd/Hi3DeltaPatch).
-After the link opened, choose the folder of version number you want to update.~
-
+Collapse no longer downloads the *Recipe* file automatically due to their size. You have to download the "**Recipe**" file to be used for the update.
 For more up-to-date links, please [join our Discord server!](https://discord.gg/vJd2exaS7j).
 
 > Link will not be provided here no more due to changes that might need to be checked before a patch can apply. Please join the server for more up-to-date announcements.
