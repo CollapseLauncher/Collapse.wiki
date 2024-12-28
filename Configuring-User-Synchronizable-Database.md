@@ -1,3 +1,8 @@
+
+> [!IMPORTANT]  
+> Wiki has been moved to our website over at https://collapselauncher.com
+> This wiki is more likely to not get updated in the favor of the website!
+
 1. Create account in Turso https://app.turso.tech/
 2. Create database group, name it how you like.
 > Fly.io is the most free one available, so we'd recommend choosing that.
