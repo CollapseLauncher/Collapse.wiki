@@ -1,3 +1,8 @@
+
+> [!IMPORTANT]  
+> Wiki has been moved to our website over at https://collapselauncher.com
+> This wiki is more likely to not get updated in the favor of the website!
+
 This feature allows you to run a command before game being launched and/or after the game has been closed.
 
 > [!CAUTION]
