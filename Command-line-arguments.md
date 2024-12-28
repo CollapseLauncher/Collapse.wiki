@@ -1,3 +1,8 @@
+
+> [!IMPORTANT]  
+> Wiki has been moved to our website over at https://collapselauncher.com
+> This wiki is more likely to not get updated in the favor of the website!
+
 # What is a command line argument?
 
 Command line arguments are special instructions that can be passed to Collapse when launching it. They can temporarily change Collapse's behaviour at start-up. Only one argument can be used per launch.
