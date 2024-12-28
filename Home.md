@@ -1,5 +1,9 @@
 # Welcome to the Collapse wiki!
 
+> [!IMPORTANT]  
+> Wiki has been moved to our website over at https://collapselauncher.com
+> This wiki is more likely to not get updated in the favor of the website!
+
 ## End-User Guide
 * [**Installation Guide**](https://github.com/CollapseLauncher/Collapse/wiki/1.-Installation-Guide)
 * [**Getting Started**](https://github.com/CollapseLauncher/Collapse/wiki/2.-Getting-Started)
