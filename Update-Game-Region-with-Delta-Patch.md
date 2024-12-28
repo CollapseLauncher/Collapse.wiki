@@ -1,3 +1,8 @@
+
+> [!IMPORTANT]  
+> Wiki has been moved to our website over at https://collapselauncher.com
+> This wiki is more likely to not get updated in the favor of the website!
+
 # What's Delta Patch Update Feature?
 The Delta Patch Update feature is an update function that Collapse uses which doesn't require you to re-download the entire game (with the benefit of having a reduced download size). This feature will only update the differences between files (hence the "Delta" name) from previous to the next version and produces the new patched files which will be used for the updating the upcoming version.
 
